@@ -1,25 +1,24 @@
 class Solution {
 public:
-    int longestPalindromeSubseq(string text1) {
-        string text2 = text1;
-        reverse(text2.begin(),text2.end());
-        int n = text1.size();
-        int m = text2.size();
-        // vector<vector<int>>dp(n+1,vector<int>(m+1,0));
-        //n = i
-        //m = j
-        vector<int>prev(m+1,0);
-        for(int i = 1; i <= n; i++){
-            vector<int>curr(m+1,0);
-            for(int j = 1; j <= m; j++){
-                if(text1[i-1] == text2[j-1]){
-                    curr[j] = 1+prev[j-1];
-                }else{
-                    curr[j] = max(curr[j-1],prev[j]);
-                }
-            }
-            prev = curr;
-        }
-        return prev[m];
+int LPS(int start,int end,string &s,vector<vector<int>>&dp){
+    if(start == end){
+        return 1;
+    }
+    if(start > end){
+        return 0;
+    }
+    if(dp[start][end] != -1){
+        return dp[start][end];
+    }
+    if(s[start] == s[end]){
+        return dp[start][end] =  2+LPS(start+1,end-1,s,dp);
+    }else{
+        return dp[start][end] =  max(LPS(start,end-1,s,dp),LPS(start+1,end,s,dp));
+    }
+}
+    int longestPalindromeSubseq(string s) {
+        int n = s.size();
+        vector<vector<int>>dp(n,vector<int>(n,-1));
+        return LPS(0,n-1,s,dp);
     }
 };
