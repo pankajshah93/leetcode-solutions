@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/pankajshah93/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pankajshah93/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/pankajshah93/leetcode-solutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/pankajshah93/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/pankajshah93/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/pankajshah93/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/pankajshah93/leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/pankajshah93/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1192-critical-connections-in-a-network](https://github.com/pankajshah93/leetcode-solutions/tree/master/1192-critical-connections-in-a-network) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0958-check-completeness-of-a-binary-tree](https://github.com/pankajshah93/leetcode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/pankajshah93/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/pankajshah93/leetcode-solutions/tree/master/1020-number-of-enclaves) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -291,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/pankajshah93/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/pankajshah93/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/pankajshah93/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -327,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/pankajshah93/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/pankajshah93/leetcode-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/pankajshah93/leetcode-solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3693-climbing-stairs-ii](https://github.com/pankajshah93/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Game Theory
 |  |
@@ -434,12 +439,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/pankajshah93/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0802-find-eventual-safe-states](https://github.com/pankajshah93/leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [1192-critical-connections-in-a-network](https://github.com/pankajshah93/leetcode-solutions/tree/master/1192-critical-connections-in-a-network) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/pankajshah93/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/pankajshah93/leetcode-solutions/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/pankajshah93/leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -500,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/pankajshah93/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/pankajshah93/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Knapsack Problem
 |  |
 | ------- |
