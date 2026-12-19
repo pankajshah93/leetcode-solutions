@@ -1,20 +1,11 @@
 class Solution {
 public:
-long long digitsum(int n){
-    long long sum = 0;
-    while(n){
-        int num = n%10;
-        sum += num;
-        n/=10;
-    }
-    return sum; 
-}
     int countEven(int num) {
-        if(digitsum(num)%2 == 0){
-            return num/2;
-        }else{
-            return (num-1)/2;
+        int sumdigit = 0,n = num;
+        while(n){
+            sumdigit+=n%10;
+            n/=10;
         }
-        return 0;
+        return sumdigit%2? (num-1)/2 : num/2;
     }
 };
