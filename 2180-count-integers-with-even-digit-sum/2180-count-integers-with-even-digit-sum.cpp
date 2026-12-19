@@ -7,20 +7,14 @@ long long digitsum(int n){
         sum += num;
         n/=10;
     }
-    return sum;
-    
-
+    return sum; 
 }
     int countEven(int num) {
-        int count = 0;
-        if(num < 2){
-            return 0;
+        if(digitsum(num)%2 == 0){
+            return num/2;
+        }else{
+            return (num-1)/2;
         }
-        for(int i = 2; i <= num; i++){
-             if((digitsum(i))%2 == 0){
-                count++;
-            }
-        }
-        return count;
+        return 0;
     }
 };
