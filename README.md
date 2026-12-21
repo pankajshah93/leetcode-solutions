@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/pankajshah93/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/pankajshah93/leetcode-solutions/tree/master/0877-stone-game) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/pankajshah93/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2376-count-special-integers](https://github.com/pankajshah93/leetcode-solutions/tree/master/2376-count-special-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/pankajshah93/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/pankajshah93/leetcode-solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/pankajshah93/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/pankajshah93/leetcode-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/pankajshah93/leetcode-solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/pankajshah93/leetcode-solutions/tree/master/2328-number-of-increasing-paths-in-a-grid) |
+| [2376-count-special-integers](https://github.com/pankajshah93/leetcode-solutions/tree/master/2376-count-special-integers) |
 | [3693-climbing-stairs-ii](https://github.com/pankajshah93/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Game Theory
 |  |
