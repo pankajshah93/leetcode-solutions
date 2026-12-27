@@ -1,7 +1,6 @@
 class Solution {
 public:
     int maxLevel(int x, int fastRate, int slowRate, int t) {
-        int nowtime = 0;
         if(slowRate > t && fastRate > t){
             return x;
         }
@@ -12,18 +11,14 @@ public:
                 if(newx >= 70){
                     diff = newx - 70;
                     x = 70;
-                }else{
-                    return newx;
-                } 
+                }else return newx;
                 t-=fastRate*(t/fastRate-diff);
             }
         } 
         if(x >= 70){
             if(t >= slowRate){
                 x+=t/slowRate;
-                if(x > 100){
-                    return 100;
-                }
+                if(x > 100) return 100;
             }
         } 
         
